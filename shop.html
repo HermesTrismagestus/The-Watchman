@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop | The Unveiled Watchman</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #050507;
+      color: #e8e4dc;
+      line-height: 1.6;
+    }
+    header {
+      text-align: center;
+      padding: 3rem 1rem 2rem;
+    }
+    header h1 {
+      font-size: clamp(2.5rem, 8vw, 4rem);
+      font-weight: 200;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: #f7f3eb;
+    }
+    header p {
+      color: #c9b896;
+      margin-top: 0.5rem;
+      letter-spacing: 0.05em;
+    }
+    .catalog {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 4rem;
+    }
+    .category {
+      margin-bottom: 4rem;
+    }
+    .category h2 {
+      font-size: 1.6rem;
+      font-weight: 300;
+      letter-spacing: 0.1em;
+      color: #f7f3eb;
+      margin-bottom: 1.5rem;
+      text-align: center;
+      text-transform: uppercase;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+    }
+    .product {
+      background: #111116;
+      border: 1px solid #2a2a32;
+      padding: 1.5rem;
+      text-align: center;
+      transition: border-color 0.3s ease;
+    }
+    .product:hover {
+      border-color: #c9b896;
+    }
+    .product img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      margin-bottom: 1rem;
+      background: #1a1a22;
+    }
+    .product h3 {
+      font-size: 1.15rem;
+      font-weight: 400;
+      margin-bottom: 0.5rem;
+      color: #f7f3eb;
+    }
+    .product p {
+      color: #b8b0a0;
+      font-size: 0.95rem;
+      margin-bottom: 1rem;
+    }
+    .price {
+      color: #c9b896;
+      font-size: 1.25rem;
+      margin-bottom: 1rem;
+    }
+    .btn {
+      display: inline-block;
+      padding: 0.7rem 1.6rem;
+      border: 1px solid #c9b896;
+      color: #c9b896;
+      text-decoration: none;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      font-size: 0.85rem;
+      transition: all 0.3s ease;
+    }
+    .btn:hover {
+      background: #c9b896;
+      color: #050507;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem 1rem 3rem;
+      color: #666;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Shop</h1>
+    <p>Books · Supplements · Digital Resources</p>
+  </header>
+
+  <section class="catalog">
+    <!-- Supplements -->
+    <div class="category">
+      <h2>Supplements</h2>
+      <div class="products">
+        <div class="product">
+          <img src="placeholder.jpg" alt="Supplement">
+          <h3>Pineal Support</h3>
+          <p>Targeted formula for focus and clarity.</p>
+          <p class="price">$34</p>
+          <a href="https://buy.stripe.com/your-link" class="btn">Buy Now</a>
+        </div>
+        <div class="product">
+          <img src="placeholder.jpg" alt="Supplement">
+          <h3>Liver Cleanse</h3>
+          <p>Support for detox and daily wellness.</p>
+          <p class="price">$29</p>
+          <a href="https://buy.stripe.com/your-link" class="btn">Buy Now</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Books -->
+    <div class="category">
+      <h2>Books</h2>
+      <div class="products">
+        <div class="product">
+          <img src="placeholder.jpg" alt="Book">
+          <h3>The Unveiled Path</h3>
+          <p>Biblical study and spiritual insight.</p>
+          <p class="price">$24</p>
+          <a href="https://buy.stripe.com/your-link" class="btn">Buy Now</a>
+        </div>
+        <div class="product">
+          <img src="placeholder.jpg" alt="Book">
+          <h3>Watchman's Testimony</h3>
+          <p>Guided notes for discernment and study.</p>
+          <p class="price">$18</p>
+          <a href="https://buy.stripe.com/your-link" class="btn">Buy Now</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Digital Downloads -->
+    <div class="category">
+      <h2>Digital Downloads</h2>
+      <div class="products">
+        <div class="product">
+          <img src="placeholder.jpg" alt="PDF">
+          <h3>Prophecy Study Pack</h3>
+          <p>Instant PDF download – Biblical timelines and notes.</p>
+          <p class="price">$12</p>
+          <a href="https://buy.stripe.com/your-link" class="btn">Get Instant Access</a>
+        </div>
+        <div class="product">
+          <img src="placeholder.jpg" alt="PDF">
+          <h3>Daily Watch Guide</h3>
+          <p>PDF workbook for spiritual discipline.</p>
+          <p class="price">$9</p>
+          <a href="https://buy.stripe.com/your-link" class="btn">Get Instant Access</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    The Watchman ©
+  </footer>
+</body>
+</html>
