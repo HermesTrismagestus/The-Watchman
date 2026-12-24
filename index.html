@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shop | The Unveiled Watchman</title>
+  <title>The Unveiled Watchman</title>
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body {
@@ -12,173 +12,140 @@
       color: #e8e4dc;
       line-height: 1.6;
     }
-    header {
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
       text-align: center;
-      padding: 3rem 1rem 2rem;
+      padding: 2rem;
+      background-image: url('watchman-bg.jpg');
+      background-size: cover;
+      background-position: center top;
+      background-repeat: no-repeat;
+      position: relative;
+      overflow: hidden;
     }
-    header h1 {
-      font-size: clamp(2.5rem, 8vw, 4rem);
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to bottom, rgba(5, 5, 7, 0.55) 0%, rgba(5, 5, 7, 0.75) 50%, rgba(5, 5, 7, 0.92) 100%);
+      pointer-events: none;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+    h1 {
+      font-size: clamp(3rem, 10vw, 6.5rem);
       font-weight: 200;
-      letter-spacing: 0.15em;
+      letter-spacing: 0.18em;
       text-transform: uppercase;
       color: #f7f3eb;
+      margin-bottom: 1rem;
+      text-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
     }
-    header p {
+    .subtitle {
+      font-size: 1.3rem;
+      letter-spacing: 0.08em;
       color: #c9b896;
-      margin-top: 0.5rem;
-      letter-spacing: 0.05em;
-    }
-    .catalog {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 2rem 1.5rem 4rem;
-    }
-    .category {
-      margin-bottom: 4rem;
-    }
-    .category h2 {
-      font-size: 1.6rem;
+      margin-bottom: 2.5rem;
       font-weight: 300;
-      letter-spacing: 0.1em;
-      color: #f7f3eb;
-      margin-bottom: 1.5rem;
-      text-align: center;
-      text-transform: uppercase;
-    }
-    .products {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 2rem;
-    }
-    .product {
-      background: #111116;
-      border: 1px solid #2a2a32;
-      padding: 1.5rem;
-      text-align: center;
-      transition: border-color 0.3s ease;
-    }
-    .product:hover {
-      border-color: #c9b896;
-    }
-    .product img {
-      width: 100%;
-      height: 200px;
-      object-fit: cover;
-      margin-bottom: 1rem;
-      background: #1a1a22;
-    }
-    .product h3 {
-      font-size: 1.15rem;
-      font-weight: 400;
-      margin-bottom: 0.5rem;
-      color: #f7f3eb;
-    }
-    .product p {
-      color: #b8b0a0;
-      font-size: 0.95rem;
-      margin-bottom: 1rem;
-    }
-    .price {
-      color: #c9b896;
-      font-size: 1.25rem;
-      margin-bottom: 1rem;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
     }
     .btn {
       display: inline-block;
-      padding: 0.7rem 1.6rem;
+      padding: 1rem 2.4rem;
       border: 1px solid #c9b896;
       color: #c9b896;
       text-decoration: none;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.15em;
       text-transform: uppercase;
-      font-size: 0.85rem;
+      font-size: 0.9rem;
       transition: all 0.3s ease;
+      background: rgba(5, 5, 7, 0.4);
     }
     .btn:hover {
       background: #c9b896;
       color: #050507;
     }
+    .section {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 5rem 2rem;
+      text-align: center;
+    }
+    .section h2 {
+      font-size: 2rem;
+      font-weight: 300;
+      letter-spacing: 0.1em;
+      margin-bottom: 1.5rem;
+      color: #f7f3eb;
+    }
+    .bio {
+      color: #b8b0a0;
+      margin-bottom: 2.5rem;
+      font-size: 1.05rem;
+    }
+    .offerings {
+      list-style: none;
+      text-align: left;
+      max-width: 500px;
+      margin: 0 auto 2.5rem;
+    }
+    .offerings li {
+      padding: 0.8rem 0;
+      border-bottom: 1px solid #2a2a32;
+      color: #c9b896;
+      letter-spacing: 0.05em;
+    }
+    .offerings li::before {
+      content: "✦ ";
+      color: #c9b896;
+    }
+    .contact {
+      color: #666;
+      font-size: 0.95rem;
+    }
+    .contact a {
+      color: #c9b896;
+      text-decoration: none;
+    }
     footer {
       text-align: center;
-      padding: 2rem 1rem 3rem;
+      padding: 3rem 1rem;
       color: #666;
       font-size: 0.85rem;
+      letter-spacing: 0.05em;
     }
   </style>
 </head>
 <body>
-  <header>
-    <h1>Shop</h1>
-    <p>Books · Supplements · Digital Resources</p>
-  </header>
-
-  <section class="catalog">
-    <!-- Supplements -->
-    <div class="category">
-      <h2>Supplements</h2>
-      <div class="products">
-        <div class="product">
-          <img src="placeholder.jpg" alt="Supplement">
-          <h3>Pineal Support</h3>
-          <p>Targeted formula for focus and clarity.</p>
-          <p class="price">$34</p>
-          <a href="https://buy.stripe.com/your-link" class="btn">Buy Now</a>
-        </div>
-        <div class="product">
-          <img src="placeholder.jpg" alt="Supplement">
-          <h3>Liver Cleanse</h3>
-          <p>Support for detox and daily wellness.</p>
-          <p class="price">$29</p>
-          <a href="https://buy.stripe.com/your-link" class="btn">Buy Now</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- Books -->
-    <div class="category">
-      <h2>Books</h2>
-      <div class="products">
-        <div class="product">
-          <img src="placeholder.jpg" alt="Book">
-          <h3>The Unveiled Path</h3>
-          <p>Biblical study and spiritual insight.</p>
-          <p class="price">$24</p>
-          <a href="https://buy.stripe.com/your-link" class="btn">Buy Now</a>
-        </div>
-        <div class="product">
-          <img src="placeholder.jpg" alt="Book">
-          <h3>The Watchman’s Testimony</h3>
-          <p>Guided notes for discernment and study.</p>
-          <p class="price">$18</p>
-          <a href="https://buy.stripe.com/your-link" class="btn">Buy Now</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- Digital Downloads -->
-    <div class="category">
-      <h2>Digital Downloads</h2>
-      <div class="products">
-        <div class="product">
-          <img src="placeholder.jpg" alt="PDF">
-          <h3>Prophecy Study Pack</h3>
-          <p>Instant PDF download – Biblical timelines and notes.</p>
-          <p class="price">$12</p>
-          <a href="https://buy.stripe.com/your-link" class="btn">Get Instant Access</a>
-        </div>
-        <div class="product">
-          <img src="placeholder.jpg" alt="PDF">
-          <h3>Daily Watch Guide</h3>
-          <p>PDF workbook for spiritual discipline.</p>
-          <p class="price">$9</p>
-          <a href="https://buy.stripe.com/your-link" class="btn">Get Instant Access</a>
-        </div>
-      </div>
+  <section class="hero">
+    <div class="hero-content">
+      <h1>The<br>Watchman</h1>
+      <p class="subtitle">Watching · Discerning · Standing<br>Navigating today's algorithmic asymmetry safely with a repertoire of ancient and updated knowledge</p>
+      <a href="https://www.facebook.com/YOUR-FACEBOOK-PAGE" class="btn" target="_blank">Enter</a>
     </div>
   </section>
 
+  <section class="section" id="enter">
+    <h2>The Watch Continues</h2>
+    <p class="bio">The Watchman creates educational materials focused on Biblical study, apocryphal texts, and occult knowledge paired with practical spiritual and wellness resources. Our products include digital books, books, and targeted supplements designed to support focus, health, and expanded awareness.</p>
+    <ul class="offerings">
+      <li>Digital Books &amp; PDFs</li>
+      <li>Printed Books</li>
+      <li>Targeted Supplements</li>
+      <li>Biblical Study Resources</li>
+      <li>Spiritual Wellness Tools</li>
+    </ul>
+    <p class="contact">Contact: <a href="mailto:The_Broken_Chain@tutamail.com">The_Broken_Chain@tutamail.com</a></p>
+  </section>
+
   <footer>
-    The Watchman © 
+    The Watchman ©
   </footer>
 </body>
 </html>
